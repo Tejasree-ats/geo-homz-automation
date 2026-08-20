@@ -1,0 +1,35 @@
+# Google Clasp & Credentials
+.clasp.json
+.clasprc.json
+credentials.json
+client_secret*.json
+token.json
+
+# Environment variables & secrets
+.env
+.env.*
+*.env
+
+# Dependencies (if clasp/node tooling is used)
+node_modules/
+package-lock.json
+
+# Logs & Debugging
+logs/
+*.log
+npm-debug.log*
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE & Editor Configs
+.idea/
+.vscode/
+*.swp
+*.swo
